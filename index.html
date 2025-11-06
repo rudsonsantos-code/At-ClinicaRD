@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica RD - Atendimento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Painel de Atendimento - Clínica RD</h1>
+        <div id="relogio">00:00:00</div>
+    </header>
+
+    <main class="container">
+
+        <section class="coluna" id="gerenciamento">
+            
+            <h2>Gerar Senha</h2>
+            <div class="botoes-senha">
+                <button id="btnPreferencial" class="btn btn-pref">
+                    ♿ Preferencial
+                </button>
+                <button id="btnExame" class="btn btn-exame">
+                    🩺 Exame (Prioritário)
+                </button>
+                <button id="btnNormal" class="btn btn-normal">
+                    👤 Normal
+                </button>
+            </div>
+
+            <hr>
+
+            <h2>Filas de Espera</h2>
+            <div class="filas-container">
+                <div class="fila-box">
+                    <h3>♿ Preferencial</h3>
+                    <ul id="lista-preferencial" class="lista-senhas">
+                        <li>(Vazio)</li>
+                    </ul>
+                </div>
+                <div class="fila-box">
+                    <h3>🩺 Exames</h3>
+                    <ul id="lista-exame" class="lista-senhas">
+                        <li>(Vazio)</li>
+                    </ul>
+                </div>
+                <div class="fila-box">
+                    <h3>👤 Normal</h3>
+                    <ul id="lista-normal" class="lista-senhas">
+                        <li>(Vazio)</li>
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="coluna" id="painel">
+            
+            <h2>Próximo Paciente</h2>
+            <div id="senha-atual-container">
+                <span id="senha-atual">--</span>
+                <span id="guiche-atual">Guichê 1</span>
+            </div>
+
+            <button id="btnChamarProximo" class="btn btn-chamar">
+                Chamar Próximo Paciente
+            </button>
+
+            <hr>
+
+            <h2>Últimas Senhas Chamadas</h2>
+            <ul id="ultimas-senhas" class="lista-senhas">
+                <li>(Nenhuma)</li>
+            </ul>
+
+            <hr>
+            
+            <h2>Relatórios</h2>
+            <div class="relatorio-box">
+                <h3>Tempo Médio de Atendimento (TMA)</h3>
+                <p id="tma-display">Calculando...</p>
+                <p>Total Atendidos: <span id="total-atendidos">0</span></p>
+            </div>
+
+            <hr>
+
+            <h2>Atendimento Virtual</h2>
+            <div class="virtual-box">
+                <p>Evite filas! Agende seu atendimento virtual.</p>
+                <button id="btnAgendarVirtual" class="btn btn-virtual">
+                    Agendar Agora
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
